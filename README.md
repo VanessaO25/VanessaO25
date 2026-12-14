@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**VanessaO25/VanessaO25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Olá! Eu sou a Vanessa 🌸
 
 Bem-vindo(a) ao meu perfil! Sou desenvolvedora Front-End em constante aprendizado, especializada em criar interfaces simples e funcionais.
